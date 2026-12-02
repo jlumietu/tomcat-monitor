@@ -3,7 +3,7 @@ Monitor apache tomcat 11.0.X version changes starting from a determinated packag
 
 ### ¿Qué ocurrirá exactamente cuando se detecte un cambio?
 
-Cuando aparezca una nueva versión de Tomcat 11.0.x (por ejemplo, al pasar de `11.0.1` a `11.0.2`) y existan diferencias en el paquete `java/org/apache/catalina/tribes`, la Action realizará automáticamente lo siguiente:
+Cuando aparezca una nueva versión de Tomcat 11.0.x (por ejemplo, al pasar de `11.0.1` a `11.0.2`) y existan diferencias en el paquete `java/org/apache/catalina/tribes`, la Action realizará automáticamente lo siguiente: 
 
 #### 1. Generación del informe (`diff_summary.txt`)
 
